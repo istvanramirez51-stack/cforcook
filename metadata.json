@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Food Platform",
+  "description": "An immersive, glassmorphism-styled food ordering platform and interactive admin dashboard with manual dual-channel checkout via WhatsApp and Instagram DM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
